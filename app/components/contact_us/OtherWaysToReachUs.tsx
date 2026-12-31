@@ -81,7 +81,7 @@ export default function OtherWaysToReachUs() {
               </p>
               <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-text">
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/manokaayatherapies?igsh=OXU5NWhtNDhtMXdq"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-primary hover:underline"
@@ -90,7 +90,7 @@ export default function OtherWaysToReachUs() {
                 </a>
                 <span className="text-text-muted">|</span>
                 <a
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/manokaayatherapies/?rdid=kLhoBOoWIHWZyyp7"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-primary hover:underline"
@@ -99,7 +99,7 @@ export default function OtherWaysToReachUs() {
                 </a>
                 <span className="text-text-muted">|</span>
                 <a
-                  href="https://youtube.com"
+                  href="https://www.youtube.com/@manokaayatherapies"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-primary hover:underline"
