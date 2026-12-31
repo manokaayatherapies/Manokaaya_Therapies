@@ -7,6 +7,14 @@ import Header from "./components/Header";
 import Script from "next/script";
 import MetaPixel from "./components/MetaPixel";
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Manokaaya Therapies",
+  description: "Mental and Emotional wellbeing with Manokaaya Therapies",
+};
+
+
 const manrope = Manrope({
   variable: "--font-manrope",
   subsets: ["latin"],
