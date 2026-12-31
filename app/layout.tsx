@@ -20,8 +20,6 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
-
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
