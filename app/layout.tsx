@@ -7,7 +7,7 @@ import Header from "./components/Header";
 import Script from "next/script";
 import MetaPixel from "./components/MetaPixel";
 
-import type { Metadata } from "next";
+
 
 export const metadata: Metadata = {
   title: "Manokaaya Therapies",
